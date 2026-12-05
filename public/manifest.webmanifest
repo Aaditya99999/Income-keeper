@@ -1,0 +1,19 @@
+{
+  "name": "LedgerFlow — Personal Money Tracker",
+  "short_name": "LedgerFlow",
+  "description": "Private personal income and expense tracker backed by Google Sheets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
